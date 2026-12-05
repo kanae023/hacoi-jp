@@ -120,6 +120,10 @@ main{margin-left:var(--sw)}
   font-family:var(--jp);font-weight:500;font-size:clamp(.82rem,1.1vw,.92rem);transition:background .25s ease,color .25s ease}
 .hero .hbtn:hover{background:var(--coral-deep);border-color:var(--coral-deep);color:#fff}
 .hero .hbtn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero .hbtns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+.hero .hbtns .hbtn{margin-top:0}
+.hero .hbtn.sub{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.hero .hbtn.sub:hover{background:#fff;border-color:#fff;color:var(--ink)}
 .tag{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.4em 1.05em;
   font-size:clamp(.66rem,1.1vw,.74rem);letter-spacing:.04em}
 
@@ -243,6 +247,9 @@ main{margin-left:var(--sw)}
   transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
 .btn:hover{transform:translateY(-2px);background:var(--coral-deep);border-color:var(--coral-deep)}
 .btn:focus-visible{outline:2px solid var(--coral-deep);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem}
+.btn.sub{background:transparent;color:var(--ink)}
+.btn.sub:hover{color:#fff}
 .btn.is-wait{background:transparent;color:var(--mist);border-color:var(--line);cursor:default}
 .btn.is-wait:hover{transform:none;background:transparent;color:var(--mist);border-color:var(--line)}
 
@@ -488,7 +495,10 @@ fill="currentColor" stroke="none">
         <span class="tag">表参道駅 徒歩3分</span>
         <span class="tag">2026年12月5日オープン</span>
       </div>
-      <a class="hbtn" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei" target="_blank" rel="noopener">オンラインで予約する</a>
+      <div class="hbtns">
+        <a class="hbtn" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei" target="_blank" rel="noopener">オンラインで予約する</a>
+        <a class="hbtn sub" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei?staffId=409911" target="_blank" rel="noopener">アイの予約はこちら</a>
+      </div>
     </div>
   </section>
 
@@ -814,7 +824,10 @@ fill="currentColor" stroke="none">
     <p class="big rv">opening<em>december 5, 2026</em></p>
     <p class="small rv">オンラインでのご予約を受け付けています。<br>
     アイ・ネイル、スタッフ指名もこちらから。</p>
-    <a class="btn rv" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei" target="_blank" rel="noopener">オンラインで予約する</a>
+    <div class="btns rv">
+      <a class="btn" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei" target="_blank" rel="noopener">オンラインで予約する</a>
+      <a class="btn sub" href="https://yui.kanzashi.com/l/30G102d8aFGc/kirei?staffId=409911" target="_blank" rel="noopener">アイ（眉・まつげ）を予約する</a>
+    </div>
   </section>
 
   <!-- 09 RECRUIT -->
